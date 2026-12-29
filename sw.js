@@ -1,6 +1,6 @@
 // Garde l'application dans le téléphone pour l'ouvrir sans internet. FILES et VERSION sont remplis à la fabrication.
-const FILES = ["./assets/index-BTF5t9mx.js","./assets/index-BmCbg4Kh.js","./assets/index-CeCRERw6.js","./assets/index-DvKPfOkU.js","./assets/main-Bm0be8Vp.js","./assets/main-DFvPI9n-.css","./assets/runes-k8TzTk4z.js","./assets/sqlite3-1OfyVWLO.wasm","./assets/sqlite3-opfs-async-proxy-DZfWh9lZ.js","./assets/sqlite3-worker1-nHRrIijK.js","./assets/web-CLTplLoJ.js","./assets/web-CtriJiav.js","./icon-192.png","./icon-512.png","./icon.ico","./index.html","./manifest.webmanifest"];
-const CACHE = 'dofus-metiers-2ecef6b2232c';
+const FILES = ["./assets/index-BObYfCR6.js","./assets/index-CPUEC8Yn.js","./assets/index-Ca1XSIn4.js","./assets/index-CwtM1QhP.js","./assets/main-BUur9QNd.js","./assets/main-Cta3iBU3.css","./assets/runes-k8TzTk4z.js","./assets/sqlite3-1OfyVWLO.wasm","./assets/sqlite3-opfs-async-proxy-DZfWh9lZ.js","./assets/sqlite3-worker1-nHRrIijK.js","./assets/web-B7yoDWlC.js","./assets/web-CuSRvaUj.js","./icon-192.png","./icon-512.png","./icon.ico","./index.html","./manifest.webmanifest"];
+const CACHE = 'dofus-metiers-b30aefe2c660';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE)
